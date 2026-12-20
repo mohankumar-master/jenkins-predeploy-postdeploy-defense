@@ -18,17 +18,18 @@ def delta(archive, node):
     out.close(); return buf.getvalue()
 def load(tag, mode='optimized'):
     """baseline: docker save, full archive imported node after node; optimized: containerd export, per-node delta, imported in parallel"""
-    t0 = time.time(); err = []; sent = {}
+    t0 = time.time(); err = []; sent = {}; fb = []
     if mode == 'baseline':
         arc = subprocess.run(['docker', 'save', tag], capture_output=True, check=True).stdout; ts = time.time() - t0
         for n in NODES: _import(n, arc, err); sent[n] = len(arc)
     else:
         arc = subprocess.run(['ctr', '-a', SOCK, '-n', 'moby', 'images', 'export', '--platform', 'linux/amd64', '-', f'docker.io/{tag}'], capture_output=True, check=True).stdout; ts = time.time() - t0
         def one(n):
-            d = delta(arc, n); sent[n] = len(d); _import(n, d, err)
+            d = delta(arc, n); sent[n] = len(d); e = []; _import(n, d, e)
+            if e: sent[n] = len(arc); fb.append(n); _import(n, arc, err)      # fallback: full archive
         th = [threading.Thread(target=one, args=(n,)) for n in NODES]; [x.start() for x in th]; [x.join() for x in th]
     if err: sys.exit(f'load failed: {err}')
-    return dict(load_s=time.time() - t0, export_s=ts, image_bytes=len(arc), sent_bytes=sent)
+    return dict(load_s=time.time() - t0, export_s=ts, image_bytes=len(arc), sent_bytes=sent, fallback=fb)
 def dep(tag, node, role, active):
     slot = node[-1]
     pod = dict(nodeSelector={'kubernetes.io/hostname': node}, terminationGracePeriodSeconds=1,

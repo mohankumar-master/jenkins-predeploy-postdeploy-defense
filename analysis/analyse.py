@@ -6,7 +6,7 @@ L = lambda f: [json.loads(l) for l in open(R / f)] if (R / f).exists() else []
 med = lambda v: round(st.median(v), 3) if v else None
 S = {}
 # ---- pipeline matrix
-B = L('ci_stages.jsonl'); CB = {int(b['tag'].rsplit('-b', 1)[1]): b for b in L('ci_builds.jsonl')}
+B = L('ci_stages.jsonl'); CB = {int(b['tag'].rsplit('-b', 1)[1]): dict(b, build=int(b['tag'].rsplit('-b', 1)[1])) for b in L('ci_builds.jsonl')}
 S['ci'] = {}
 for cfg in ('baseline', 'optimized'):
     X = [b for b in B if b['config'] == cfg]

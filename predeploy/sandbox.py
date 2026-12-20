@@ -52,7 +52,11 @@ def run(tag, window=20.0, early_exit=False, use_manifest=True):
                     urllib.request.urlopen(u + '/item', timeout=1).read()
                     urllib.request.urlopen(urllib.request.Request(u + '/order', b'{"item":"sbx","qty":1}', method='POST', headers={'Content-Type': 'application/json'}), timeout=1).read()
                 except Exception: pass
-            s = sample(pid0); s['dt'] = s['t'] - t_start; S.append(s); k += 1
+            try: s = sample(pid0)
+            except FileNotFoundError:                                # the container exited: the service cannot run as built
+                st = json.loads(subprocess.run(['docker', 'inspect', '-f', '{{json .State}}', name], capture_output=True, text=True).stdout or '{}')
+                hits.setdefault(('exit', f"container exited with code {st.get('ExitCode')}"), time.time() - t_start); break
+            s['dt'] = s['t'] - t_start; S.append(s); k += 1
             for c in s['procs']:
                 if not any(b in c for b in BASE_CMD) and not any(a in c for a in allow_p): hits.setdefault(('process', c[:120]), s['dt'])
             for e in s['egress']:

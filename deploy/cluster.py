@@ -48,7 +48,13 @@ def apply(objs): return kc('apply', '-f', '-', inp=json.dumps(dict(apiVersion='v
 def reset():
     kc('delete', 'networkpolicy', '--all'); kc('delete', 'deployment', '-l', 'app=shop', '--wait=true')
     for n in NODES: subprocess.run(['k3s', 'kubectl', 'uncordon', n], capture_output=True)
-def deploy(tag, primary='node-a', standby='node-b'):
+def ensure(tag):
+    """re-import the image on workers whose runtime no longer holds it (kubelet image garbage collection removes unused images)"""
+    miss = [n for n in NODES if f'docker.io/{tag}' not in subprocess.run(['docker', 'exec', n, 'k3s', 'ctr', '-n', 'k8s.io', 'images', 'ls', '-q'], capture_output=True, text=True).stdout.split()]
+    if miss: load(tag, 'optimized')
+    return miss
+def deploy(tag, primary='node-a', standby='node-b', check=False):
+    if check: ensure(tag)
     t0 = time.time(); reset(); objs = [dep(tag, primary, 'primary', True)] + ([dep(tag, standby, 'standby', False)] if standby else []) + services()
     r = apply(objs)
     if r.returncode: sys.exit('apply failed: ' + r.stderr[-300:])

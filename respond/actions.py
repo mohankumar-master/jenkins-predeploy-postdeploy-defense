@@ -3,7 +3,7 @@ isolate: Kubernetes NetworkPolicy on the active pod. When one source dominates t
 source is excluded (attacker-scoped policy); when the sources are spoofed or spread, ingress is restricted to the cluster and known clients.
 migrate(warm): fence the primary, promote the standby after a final delta of the replicated log, switch the service label, verify, then
 recreate a standby on the remaining worker. migrate(cold): fence the primary, export its log, start a new pod on another worker, import, switch."""
-import collections, json, os, subprocess, sys, threading, time, urllib.request, pathlib
+import collections, json, os, subprocess, sys, threading, time, urllib.request, urllib.error, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'deploy'))
 import cluster as C
 ACTION = {'httpflood': 'isolate', 'slowloris': 'isolate', 'portscan': 'isolate', 'synflood': 'isolate', 'miner': 'migrate', 'beacon': 'migrate'}
@@ -68,7 +68,11 @@ def migrate(node, podip, mode='warm', **_):
         used = {x['node'] for x in P.values() if not x['deleting']}; target = [n for n in C.NODES if n not in used][0]
         C.apply([C.dep(tag, target, 'restore', False)]); C.kc('rollout', 'status', f'deployment/shop-{target[-1]}', '--timeout=120s'); T['t_running'] = time.time()
         B = C.pods()[target[-1]]
-        r = json.loads(urllib.request.urlopen(urllib.request.Request(f'http://{B["ip"]}:9090/import', log, method='POST', headers={'Content-Type': 'application/json'}), timeout=5).read()); T['t_import'] = time.time()
+        for i in range(20):                                          # the second listener may accept a moment after readiness
+            try: r = json.loads(urllib.request.urlopen(urllib.request.Request(f'http://{B["ip"]}:9090/import', log, method='POST', headers={'Content-Type': 'application/json'}), timeout=5).read()); break
+            except urllib.error.URLError:
+                time.sleep(0.1); B = C.pods()[target[-1]]
+        T['t_import'] = time.time()
         if r.get('n') != fence['n']: return dict(action='migrate', mode=mode, ok=False, err='import mismatch', **T)
         C.kc('label', 'pod', B['name'], 'active=true', '--overwrite'); C.kc('label', 'pod', A['name'], 'active=false', '--overwrite'); T['t_switch'] = time.time(); T['n'] = r['n']
     T['t_serving'] = wait_serving(target)

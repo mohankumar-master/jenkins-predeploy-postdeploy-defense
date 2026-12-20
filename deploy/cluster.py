@@ -64,9 +64,11 @@ def deploy(tag, primary='node-a', standby='node-b', check=False):
         if r.returncode: sys.exit('rollout failed: ' + r.stderr[-300:])
     return time.time() - t0
 def pods():
+    """pods by slot; a pod that is being deleted never shadows a live pod of the same slot"""
+    L = sorted(json.loads(kc('get', 'pods', '-l', 'app=shop', '-o', 'json').stdout)['items'], key=lambda p: 'deletionTimestamp' not in p['metadata'])
     return {p['metadata']['labels']['slot']: dict(name=p['metadata']['name'], ip=p['status'].get('podIP'), node=p['spec']['nodeName'], active=p['metadata']['labels'].get('active'),
             ready=all(c.get('ready') for c in p['status'].get('containerStatuses', [])), deleting='deletionTimestamp' in p['metadata'])
-            for p in json.loads(kc('get', 'pods', '-l', 'app=shop', '-o', 'json').stdout)['items']}
+            for p in L}
 def cip(name='shop'): return json.loads(kc('get', 'svc', name, '-o', 'json').stdout)['spec']['clusterIP']
 def smoke():
     u = f'http://{cip()}'; t0 = time.time()

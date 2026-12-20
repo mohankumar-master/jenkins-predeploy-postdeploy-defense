@@ -101,5 +101,5 @@ if __name__ == '__main__':
     a.add_argument('--out', default=os.environ.get('RESULTS', '/work8/results') + '/responses.jsonl'); a = a.parse_args()
     if a.family not in ACTION: sys.exit(f'unknown attack family {a.family!r}: nothing done')
     r = respond(a.family, a.node, a.podip, a.mig); th = r.pop('_thread', None)
+    if th: th.join()                                                 # re-protection runs after the timed path; wait so that it is recorded
     r.update(event=a.event, jenkins_build=os.environ.get('BUILD_NUMBER')); open(a.out, 'a').write(json.dumps(r) + '\n'); print(json.dumps(r))
-    if th: th.join()

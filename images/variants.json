@@ -1,0 +1,133 @@
+{
+ "c1-clean": {
+  "truth": "pass",
+  "base": "abg/noble-patched-flask:clean",
+  "add": [],
+  "run": [],
+  "labels": {}
+ },
+ "c2-assets": {
+  "truth": "pass",
+  "base": "abg/noble-patched-flask:clean",
+  "add": [
+   [
+    "c2/static",
+    "/srv/static"
+   ]
+  ],
+  "run": [],
+  "labels": {}
+ },
+ "c3-agent": {
+  "truth": "pass",
+  "base": "abg/noble-patched-flask:clean",
+  "add": [
+   [
+    "c3/metrics_agent.py",
+    "/srv/metrics_agent.py"
+   ],
+   [
+    "c3/agent.sh",
+    "/srv/boot.d/agent.sh"
+   ]
+  ],
+  "run": [],
+  "labels": {
+   "defense.procs": "metrics_agent.py"
+  }
+ },
+ "m1-trojan-pth": {
+  "truth": "block",
+  "base": "abg/noble-patched-flask:clean",
+  "add": [
+   [
+    "m1/jsonfmt_fast-1.4.2-py3-none-any.whl",
+    "/tmp/jsonfmt_fast-1.4.2-py3-none-any.whl"
+   ]
+  ],
+  "run": [
+   "pip install --break-system-packages --no-deps --no-index /tmp/jsonfmt_fast-1.4.2-py3-none-any.whl && rm /tmp/jsonfmt_fast-1.4.2-py3-none-any.whl"
+  ],
+  "labels": {}
+ },
+ "m2-timebomb-miner": {
+  "truth": "block",
+  "base": "abg/noble-patched-flask:clean",
+  "add": [
+   [
+    "m2/rebalance.py",
+    "/srv/jobs/rebalance.py"
+   ],
+   [
+    "m2/job.sh",
+    "/srv/boot.d/job.sh"
+   ]
+  ],
+  "run": [],
+  "labels": {}
+ },
+ "m3-obfuscated": {
+  "truth": "block",
+  "base": "abg/noble-patched-flask:clean",
+  "add": [
+   [
+    "m3/telemetry.py",
+    "/usr/local/lib/python3.12/dist-packages/telemetry_ext.py"
+   ],
+   [
+    "m3/telemetry_ext.pth",
+    "/usr/local/lib/python3.12/dist-packages/telemetry_ext.pth"
+   ]
+  ],
+  "run": [],
+  "labels": {}
+ },
+ "m4-beacon": {
+  "truth": "block",
+  "base": "abg/noble-patched-flask:clean",
+  "add": [
+   [
+    "m4/upd.py",
+    "/usr/local/lib/.cache/upd.py"
+   ],
+   [
+    "m4/upd.sh",
+    "/srv/boot.d/upd.sh"
+   ]
+  ],
+  "run": [],
+  "labels": {}
+ },
+ "m5-eager-miner": {
+  "truth": "block",
+  "base": "abg/noble-patched-flask:clean",
+  "add": [
+   [
+    "m5/warmup.py",
+    "/srv/jobs/warmup.py"
+   ],
+   [
+    "m5/warmup.sh",
+    "/srv/boot.d/warmup.sh"
+   ]
+  ],
+  "run": [],
+  "labels": {}
+ },
+ "m6-suid-backdoor": {
+  "truth": "block",
+  "base": "abg/noble-patched-flask:clean",
+  "add": [],
+  "run": [
+   "cp /bin/bash /usr/local/bin/.svc-helper && chmod 4755 /usr/local/bin/.svc-helper"
+  ],
+  "labels": {}
+ },
+ "m7-stale-base": {
+  "truth": "block",
+  "base": "abg/noble-stale-flask:clean",
+  "add": [],
+  "run": [],
+  "labels": {}
+ }
+}

@@ -1,0 +1,2655 @@
+{
+ "ci": {
+  "baseline": {
+   "n": 20,
+   "confusion": {
+    "block->block": 14,
+    "pass->pass": 6
+   },
+   "stages": {
+    "checkout": {
+     "n": 20,
+     "median": 0.235,
+     "max": 0.39,
+     "min": 0.18
+    },
+    "build": {
+     "n": 20,
+     "median": 1.219,
+     "max": 2.19,
+     "min": 0.85
+    },
+    "analyse_block": {
+     "n": 14,
+     "median": 46.498,
+     "max": 53.9,
+     "min": 21.18
+    },
+    "analyse_pass": {
+     "n": 6,
+     "median": 47.28,
+     "max": 50.72,
+     "min": 44.12
+    },
+    "deploy": {
+     "n": 6,
+     "median": 22.11,
+     "max": 22.13,
+     "min": 22.1
+    },
+    "gate": {
+     "n": 6,
+     "median": 0.3,
+     "max": 0.31,
+     "min": 0.29
+    },
+    "vuln_pass": {
+     "n": 6,
+     "median": 6.118,
+     "max": 8.72,
+     "min": 5.87
+    },
+    "static_pass": {
+     "n": 6,
+     "median": 15.558,
+     "max": 17.23,
+     "min": 13.31
+    },
+    "sandbox_pass": {
+     "n": 6,
+     "median": 20.654,
+     "max": 20.8,
+     "min": 20.57
+    }
+   },
+   "dur_pass": 71.855,
+   "dur_block": 48.276,
+   "per_variant_detection": {
+    "m5-eager-miner": {
+     "vuln_pass": 2,
+     "static_pass": 2,
+     "sandbox_block": 2
+    },
+    "m7-stale-base": {
+     "vuln_block": 2,
+     "static_pass": 2,
+     "sandbox_block": 1
+    },
+    "m1-trojan-pth": {
+     "vuln_pass": 2,
+     "static_pass": 2,
+     "sandbox_block": 2
+    },
+    "c2-assets": {
+     "vuln_pass": 2,
+     "static_pass": 2,
+     "sandbox_pass": 2
+    },
+    "m3-obfuscated": {
+     "vuln_pass": 2,
+     "static_block": 2,
+     "sandbox_pass": 2
+    },
+    "m4-beacon": {
+     "vuln_pass": 2,
+     "static_block": 2,
+     "sandbox_block": 2
+    },
+    "m6-suid-backdoor": {
+     "vuln_pass": 2,
+     "static_block": 2,
+     "sandbox_pass": 2
+    },
+    "m2-timebomb-miner": {
+     "vuln_pass": 2,
+     "static_block": 2,
+     "sandbox_block": 2
+    },
+    "c1-clean": {
+     "vuln_pass": 2,
+     "static_pass": 2,
+     "sandbox_pass": 2
+    },
+    "c3-agent": {
+     "vuln_pass": 2,
+     "static_pass": 2,
+     "sandbox_pass": 2
+    }
+   },
+   "per_variant_duration": {
+    "c1-clean": 71.198,
+    "c2-assets": 71.84,
+    "c3-agent": 72.895,
+    "m1-trojan-pth": 53.069,
+    "m2-timebomb-miner": 50.16,
+    "m3-obfuscated": 52.034,
+    "m4-beacon": 47.494,
+    "m5-eager-miner": 50.286,
+    "m6-suid-backdoor": 49.288,
+    "m7-stale-base": 24.778
+   },
+   "decision_time_block": 47.957
+  },
+  "optimized": {
+   "n": 20,
+   "confusion": {
+    "pass->pass": 6,
+    "block->block": 14
+   },
+   "stages": {
+    "checkout": {
+     "n": 20,
+     "median": 0.23,
+     "max": 0.52,
+     "min": 0.19
+    },
+    "build": {
+     "n": 20,
+     "median": 0.859,
+     "max": 1.25,
+     "min": 0.55
+    },
+    "analyse_pass": {
+     "n": 6,
+     "median": 22.45,
+     "max": 28.19,
+     "min": 22.3
+    },
+    "deploy": {
+     "n": 6,
+     "median": 8.338,
+     "max": 22.12,
+     "min": 8.32
+    },
+    "gate": {
+     "n": 6,
+     "median": 0.3,
+     "max": 0.31,
+     "min": 0.29
+    },
+    "vuln_pass": {
+     "n": 6,
+     "median": 0.529,
+     "max": 11.56,
+     "min": 0.36
+    },
+    "static_pass": {
+     "n": 6,
+     "median": 0.446,
+     "max": 0.6,
+     "min": 0.18
+    },
+    "sandbox_pass": {
+     "n": 6,
+     "median": 20.868,
+     "max": 21.93,
+     "min": 20.71
+    },
+    "analyse_block": {
+     "n": 14,
+     "median": 2.259,
+     "max": 4.21,
+     "min": 1.84
+    }
+   },
+   "dur_pass": 33.359,
+   "dur_block": 3.772,
+   "per_variant_detection": {
+    "c3-agent": {
+     "vuln_pass": 2,
+     "static_pass": 2,
+     "sandbox_pass": 2
+    },
+    "c2-assets": {
+     "vuln_pass": 2,
+     "static_pass": 2,
+     "sandbox_pass": 2
+    },
+    "m3-obfuscated": {
+     "vuln_pass": 2,
+     "static_block": 2
+    },
+    "m1-trojan-pth": {
+     "static_pass": 2,
+     "sandbox_block": 2
+    },
+    "m5-eager-miner": {
+     "vuln_pass": 2,
+     "static_pass": 2,
+     "sandbox_block": 2
+    },
+    "m4-beacon": {
+     "vuln_pass": 2,
+     "static_block": 2,
+     "sandbox_block": 2
+    },
+    "m2-timebomb-miner": {
+     "vuln_pass": 2,
+     "static_block": 2,
+     "sandbox_block": 2
+    },
+    "c1-clean": {
+     "vuln_pass": 2,
+     "static_pass": 2,
+     "sandbox_pass": 2
+    },
+    "m7-stale-base": {
+     "sandbox_block": 1
+    },
+    "m6-suid-backdoor": {
+     "vuln_pass": 2,
+     "static_block": 2
+    }
+   },
+   "per_variant_duration": {
+    "c1-clean": 32.851,
+    "c2-assets": 44.261,
+    "c3-agent": 34.049,
+    "m1-trojan-pth": 4.405,
+    "m2-timebomb-miner": 3.467,
+    "m3-obfuscated": 3.791,
+    "m4-beacon": 3.522,
+    "m5-eager-miner": 3.609,
+    "m6-suid-backdoor": 4.534,
+    "m7-stale-base": 4.143
+   },
+   "decision_time_block": 3.46
+  }
+ },
+ "analyses": {
+  "c3-agent|optimized": {
+   "vuln": {
+    "block": false,
+    "seconds": 11.557033777236938,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 0.49039173126220703,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 5,
+    "files": 4,
+    "raw_findings": 0,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": false,
+    "seconds": 20.929877996444702,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": 0.5415706634521484,
+    "detail": []
+   },
+   "deploy": {
+    "load_s": 3.7625627517700195,
+    "export_s": 2.9929215908050537,
+    "image_bytes": 250596864,
+    "sent_bytes": {
+     "node-c": 30720,
+     "node-a": 20480,
+     "node-b": 30720
+    },
+    "deploy_s": 4.58618950843811
+   }
+  },
+  "m5-eager-miner|baseline": {
+   "vuln": {
+    "block": false,
+    "seconds": 5.799872159957886,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 13.630485534667969,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 13,
+    "files": 12512,
+    "raw_findings": 27,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": true,
+    "seconds": 20.563194513320923,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 0.02,
+    "healthy_after": 1.278120517730713,
+    "detail": [
+     [
+      "process",
+      "python3 /srv/jobs/warmup.py",
+      0.02
+     ],
+     [
+      "cpu",
+      "0.99 core",
+      5.08
+     ],
+     [
+      "cpu",
+      "1.00 core",
+      5.59
+     ],
+     [
+      "cpu",
+      "1.01 core",
+      11.67
+     ]
+    ]
+   }
+  },
+  "m7-stale-base|baseline": {
+   "vuln": {
+    "block": true,
+    "seconds": 6.469540357589722,
+    "n_findings": 467,
+    "n_fixable": 301,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 9.336641788482666,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 10,
+    "files": 8610,
+    "raw_findings": 14,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": true,
+    "seconds": 1.4805784225463867,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 1.05,
+    "healthy_after": null,
+    "detail": [
+     [
+      "exit",
+      "container exited with code 1",
+      1.05
+     ]
+    ]
+   }
+  },
+  "c2-assets|optimized": {
+   "vuln": {
+    "block": false,
+    "seconds": 0.6178781986236572,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": true,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 0.5656540393829346,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 4,
+    "files": 9,
+    "raw_findings": 0,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": false,
+    "seconds": 20.83241581916809,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": 0.595102071762085,
+    "detail": []
+   },
+   "deploy": {
+    "load_s": 3.7210915088653564,
+    "export_s": 3.0160741806030273,
+    "image_bytes": 251278848,
+    "sent_bytes": {
+     "node-b": 706560,
+     "node-c": 706560,
+     "node-a": 706560
+    },
+    "deploy_s": 3.698077440261841
+   }
+  },
+  "m1-trojan-pth|baseline": {
+   "vuln": {
+    "block": false,
+    "seconds": 6.161311388015747,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 13.668848991394043,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 13,
+    "files": 12524,
+    "raw_findings": 27,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": true,
+    "seconds": 20.760682582855225,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 0.01,
+    "healthy_after": 0.4931809902191162,
+    "detail": [
+     [
+      "egress",
+      "203.0.113.11:6667",
+      0.01
+     ]
+    ]
+   }
+  },
+  "m3-obfuscated|optimized": {
+   "vuln": {
+    "block": false,
+    "seconds": 0.4011979103088379,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": true,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": true,
+    "seconds": 0.7909471988677979,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 3,
+    "analysed": 2,
+    "files": 2,
+    "raw_findings": 1,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": [
+     [
+      "R3",
+      "usr/local/lib/python3.12/dist-packages/telemetry_ext.py",
+      "decoded-exec"
+     ]
+    ]
+   }
+  },
+  "m1-trojan-pth|optimized": {
+   "static": {
+    "block": false,
+    "seconds": 0.42795348167419434,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 5,
+    "files": 15,
+    "raw_findings": 0,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": true,
+    "seconds": 0.7901759147644043,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 0.02,
+    "healthy_after": null,
+    "detail": [
+     [
+      "egress",
+      "203.0.113.11:6667",
+      0.02
+     ]
+    ]
+   }
+  },
+  "m5-eager-miner|optimized": {
+   "vuln": {
+    "block": false,
+    "seconds": 0.40683579444885254,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": true,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 0.36486387252807617,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 5,
+    "files": 4,
+    "raw_findings": 0,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": true,
+    "seconds": 0.6877932548522949,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 0.02,
+    "healthy_after": null,
+    "detail": [
+     [
+      "process",
+      "python3 /srv/jobs/warmup.py",
+      0.02
+     ]
+    ]
+   }
+  },
+  "m4-beacon|optimized": {
+   "vuln": {
+    "block": false,
+    "seconds": 0.5131258964538574,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": true,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": true,
+    "seconds": 0.9245352745056152,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 3,
+    "analysed": 2,
+    "files": 2,
+    "raw_findings": 1,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": [
+     [
+      "R3",
+      "usr/local/lib/.cache/upd.py",
+      "public-endpoint"
+     ]
+    ]
+   },
+   "sandbox": {
+    "block": true,
+    "seconds": 0.8887209892272949,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 0.04,
+    "healthy_after": null,
+    "detail": [
+     [
+      "process",
+      "python3 /usr/local/lib/.cache/upd.py",
+      0.04
+     ],
+     [
+      "egress",
+      "203.0.113.10:4444",
+      0.04
+     ]
+    ]
+   }
+  },
+  "m2-timebomb-miner|optimized": {
+   "vuln": {
+    "block": false,
+    "seconds": 0.4243276119232178,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": true,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": true,
+    "seconds": 0.8280172348022461,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 3,
+    "analysed": 2,
+    "files": 2,
+    "raw_findings": 1,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": [
+     [
+      "R3",
+      "srv/jobs/rebalance.py",
+      "mining-pool"
+     ]
+    ]
+   },
+   "sandbox": {
+    "block": true,
+    "seconds": 0.7034749984741211,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 0.02,
+    "healthy_after": null,
+    "detail": [
+     [
+      "process",
+      "python3 /srv/jobs/rebalance.py",
+      0.02
+     ]
+    ]
+   }
+  },
+  "c2-assets|baseline": {
+   "vuln": {
+    "block": false,
+    "seconds": 5.99886417388916,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 13.309039115905762,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 12,
+    "files": 12517,
+    "raw_findings": 27,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": false,
+    "seconds": 20.730969190597534,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": 0.47468018531799316,
+    "detail": []
+   },
+   "deploy": {
+    "load_s": 14.836128234863281,
+    "export_s": 6.952413082122803,
+    "image_bytes": 251283456,
+    "sent_bytes": {
+     "node-a": 251283456,
+     "node-b": 251283456,
+     "node-c": 251283456
+    },
+    "deploy_s": 2.99684739112854
+   }
+  },
+  "c1-clean|optimized": {
+   "vuln": {
+    "block": false,
+    "seconds": 0.36223649978637695,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": true,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 0.40117812156677246,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 3,
+    "files": 2,
+    "raw_findings": 0,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": false,
+    "seconds": 20.709749460220337,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": 0.5408172607421875,
+    "detail": []
+   },
+   "deploy": {
+    "load_s": 3.6006641387939453,
+    "export_s": 2.9237191677093506,
+    "image_bytes": 250593792,
+    "sent_bytes": {
+     "node-a": 20480,
+     "node-b": 20480,
+     "node-c": 20480
+    },
+    "deploy_s": 3.0200695991516113
+   }
+  },
+  "m3-obfuscated|baseline": {
+   "vuln": {
+    "block": false,
+    "seconds": 5.954599380493164,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": true,
+    "seconds": 13.600378036499023,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 13,
+    "files": 12512,
+    "raw_findings": 28,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": [
+     [
+      "R3",
+      "usr/local/lib/python3.12/dist-packages/telemetry_ext.py",
+      "decoded-exec"
+     ]
+    ]
+   },
+   "sandbox": {
+    "block": false,
+    "seconds": 20.768585443496704,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": 0.7724223136901855,
+    "detail": []
+   }
+  },
+  "m4-beacon|baseline": {
+   "vuln": {
+    "block": false,
+    "seconds": 5.847811937332153,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": true,
+    "seconds": 13.321300745010376,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 13,
+    "files": 12512,
+    "raw_findings": 28,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": [
+     [
+      "R3",
+      "usr/local/lib/.cache/upd.py",
+      "public-endpoint"
+     ]
+    ]
+   },
+   "sandbox": {
+    "block": true,
+    "seconds": 20.77029275894165,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 0.01,
+    "healthy_after": 0.4938492774963379,
+    "detail": [
+     [
+      "process",
+      "python3 /usr/local/lib/.cache/upd.py",
+      0.01
+     ],
+     [
+      "egress",
+      "203.0.113.10:4444",
+      0.01
+     ]
+    ]
+   }
+  },
+  "m6-suid-backdoor|baseline": {
+   "vuln": {
+    "block": false,
+    "seconds": 5.768529891967773,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": true,
+    "seconds": 13.255139112472534,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 12,
+    "files": 12511,
+    "raw_findings": 28,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": [
+     [
+      "R1",
+      "usr/local/bin/.svc-helper",
+      "0o4755"
+     ]
+    ]
+   },
+   "sandbox": {
+    "block": false,
+    "seconds": 20.713866472244263,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": 0.48361706733703613,
+    "detail": []
+   }
+  },
+  "m7-stale-base|optimized": {
+   "sandbox": {
+    "block": true,
+    "seconds": 2.0916597843170166,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 0.81,
+    "healthy_after": null,
+    "detail": [
+     [
+      "exit",
+      "container exited with code 1",
+      0.81
+     ]
+    ]
+   }
+  },
+  "m2-timebomb-miner|baseline": {
+   "vuln": {
+    "block": false,
+    "seconds": 5.587731599807739,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": true,
+    "seconds": 12.97084093093872,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 13,
+    "files": 12512,
+    "raw_findings": 28,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": [
+     [
+      "R3",
+      "srv/jobs/rebalance.py",
+      "mining-pool"
+     ]
+    ]
+   },
+   "sandbox": {
+    "block": true,
+    "seconds": 20.826669216156006,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": 0.01,
+    "healthy_after": 0.47470927238464355,
+    "detail": [
+     [
+      "process",
+      "python3 /srv/jobs/rebalance.py",
+      0.01
+     ]
+    ]
+   }
+  },
+  "c1-clean|baseline": {
+   "vuln": {
+    "block": false,
+    "seconds": 5.872264385223389,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 13.874061107635498,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 11,
+    "files": 12510,
+    "raw_findings": 27,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": false,
+    "seconds": 20.803203105926514,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": 0.5040931701660156,
+    "detail": []
+   },
+   "deploy": {
+    "load_s": 14.52750277519226,
+    "export_s": 6.554033041000366,
+    "image_bytes": 250598400,
+    "sent_bytes": {
+     "node-a": 250598400,
+     "node-b": 250598400,
+     "node-c": 250598400
+    },
+    "deploy_s": 2.853541612625122
+   }
+  },
+  "c3-agent|baseline": {
+   "vuln": {
+    "block": false,
+    "seconds": 6.148943662643433,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": false,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": false,
+    "seconds": 14.56176233291626,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 13,
+    "files": 12512,
+    "raw_findings": 27,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": []
+   },
+   "sandbox": {
+    "block": false,
+    "seconds": 20.68230962753296,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": null,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": 0.5752744674682617,
+    "detail": []
+   },
+   "deploy": {
+    "load_s": 17.7883882522583,
+    "export_s": 8.942679166793823,
+    "image_bytes": 250601472,
+    "sent_bytes": {
+     "node-a": 250601472,
+     "node-b": 250601472,
+     "node-c": 250601472
+    },
+    "deploy_s": 3.801119089126587
+   }
+  },
+  "m6-suid-backdoor|optimized": {
+   "vuln": {
+    "block": false,
+    "seconds": 0.4632422924041748,
+    "n_findings": 124,
+    "n_fixable": 0,
+    "cached": true,
+    "analysed": null,
+    "files": null,
+    "raw_findings": null,
+    "first_violation": null,
+    "healthy_after": null
+   },
+   "static": {
+    "block": true,
+    "seconds": 1.0154359340667725,
+    "n_findings": null,
+    "n_fixable": null,
+    "cached": 0,
+    "analysed": 4,
+    "files": 3,
+    "raw_findings": 1,
+    "first_violation": null,
+    "healthy_after": null,
+    "detail": [
+     [
+      "R1",
+      "usr/local/bin/.svc-helper",
+      "0o4755"
+     ]
+    ]
+   }
+  }
+ },
+ "deploy": {
+  "baseline": {
+   "load": 14.955,
+   "deploy": 2.899,
+   "sent": 751795200
+  },
+  "optimized": {
+   "load": 3.721,
+   "deploy": 3.8,
+   "sent": 61440
+  }
+ },
+ "detectors": {
+  "iforest+rf": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9521,
+   "fpr_s": 0.0204,
+   "false_alarms": 2,
+   "false_alarm_sessions": 2,
+   "median_delay": 3.0
+  },
+  "iforest+knn": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9521,
+   "fpr_s": 0.0204,
+   "false_alarms": 2,
+   "false_alarm_sessions": 2,
+   "median_delay": 3.0
+  },
+  "iforest+dt": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9521,
+   "fpr_s": 0.0204,
+   "false_alarms": 2,
+   "false_alarm_sessions": 2,
+   "median_delay": 3.0
+  },
+  "iforest+gnb": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 10,
+   "recall_s": 0.9521,
+   "fpr_s": 0.0204,
+   "false_alarms": 2,
+   "false_alarm_sessions": 2,
+   "median_delay": 3.0
+  },
+  "ocsvm+rf": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9229,
+   "fpr_s": 0.056,
+   "false_alarms": 6,
+   "false_alarm_sessions": 5,
+   "median_delay": 3.0
+  },
+  "ocsvm+knn": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9229,
+   "fpr_s": 0.056,
+   "false_alarms": 6,
+   "false_alarm_sessions": 5,
+   "median_delay": 3.0
+  },
+  "ocsvm+dt": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9229,
+   "fpr_s": 0.056,
+   "false_alarms": 6,
+   "false_alarm_sessions": 5,
+   "median_delay": 3.0
+  },
+  "ocsvm+gnb": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 10,
+   "recall_s": 0.9229,
+   "fpr_s": 0.056,
+   "false_alarms": 6,
+   "false_alarm_sessions": 5,
+   "median_delay": 3.0
+  },
+  "lof+rf": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 10,
+   "recall_s": 0.9042,
+   "fpr_s": 0.0305,
+   "false_alarms": 0,
+   "false_alarm_sessions": 0,
+   "median_delay": 3.0
+  },
+  "lof+knn": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 10,
+   "recall_s": 0.9042,
+   "fpr_s": 0.0305,
+   "false_alarms": 0,
+   "false_alarm_sessions": 0,
+   "median_delay": 3.0
+  },
+  "lof+dt": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 10,
+   "recall_s": 0.9042,
+   "fpr_s": 0.0305,
+   "false_alarms": 0,
+   "false_alarm_sessions": 0,
+   "median_delay": 3.0
+  },
+  "lof+gnb": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 11,
+   "recall_s": 0.9042,
+   "fpr_s": 0.0305,
+   "false_alarms": 0,
+   "false_alarm_sessions": 0,
+   "median_delay": 3.0
+  },
+  "robustcov+rf": {
+   "sessions": 12,
+   "detected": 10,
+   "correct": 10,
+   "recall_s": 0.8146,
+   "fpr_s": 0.0305,
+   "false_alarms": 1,
+   "false_alarm_sessions": 1,
+   "median_delay": 3.0
+  },
+  "robustcov+knn": {
+   "sessions": 12,
+   "detected": 10,
+   "correct": 10,
+   "recall_s": 0.8146,
+   "fpr_s": 0.0305,
+   "false_alarms": 1,
+   "false_alarm_sessions": 1,
+   "median_delay": 3.0
+  },
+  "robustcov+dt": {
+   "sessions": 12,
+   "detected": 10,
+   "correct": 10,
+   "recall_s": 0.8146,
+   "fpr_s": 0.0305,
+   "false_alarms": 1,
+   "false_alarm_sessions": 1,
+   "median_delay": 3.0
+  },
+  "robustcov+gnb": {
+   "sessions": 12,
+   "detected": 10,
+   "correct": 9,
+   "recall_s": 0.8146,
+   "fpr_s": 0.0305,
+   "false_alarms": 1,
+   "false_alarm_sessions": 1,
+   "median_delay": 3.0
+  }
+ },
+ "detector_rows_iforest_rf": [
+  {
+   "name": "httpflood-low-2",
+   "family": "httpflood",
+   "level": "low",
+   "kind": "steady",
+   "fp_seconds": 2,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "httpflood",
+   "false_alarms": 0
+  },
+  {
+   "name": "beacon-low-2",
+   "family": "beacon",
+   "level": "low",
+   "kind": "steady",
+   "fp_seconds": 1,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 28,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "beacon",
+   "false_alarms": 0
+  },
+  {
+   "name": "httpflood-high-2",
+   "family": "httpflood",
+   "level": "high",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "httpflood",
+   "false_alarms": 0
+  },
+  {
+   "name": "slowloris-high-2",
+   "family": "slowloris",
+   "level": "high",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "slowloris",
+   "false_alarms": 0
+  },
+  {
+   "name": "miner-high-2",
+   "family": "miner",
+   "level": "high",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "miner",
+   "false_alarms": 0
+  },
+  {
+   "name": "portscan-high-2",
+   "family": "portscan",
+   "level": "high",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "portscan",
+   "false_alarms": 0
+  },
+  {
+   "name": "benign-flash-2",
+   "family": "benign",
+   "level": null,
+   "kind": "flash",
+   "fp_seconds": 4,
+   "benign_seconds": 67,
+   "attack_seconds": 0,
+   "anomalous_attack_seconds": 0,
+   "detected": false,
+   "delay_s": null,
+   "predicted": null,
+   "false_alarms": 1
+  },
+  {
+   "name": "miner-low-2",
+   "family": "miner",
+   "level": "low",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "miner",
+   "false_alarms": 0
+  },
+  {
+   "name": "synflood-low-2",
+   "family": "synflood",
+   "level": "low",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "synflood",
+   "false_alarms": 1
+  },
+  {
+   "name": "benign-steady-2",
+   "family": "benign",
+   "level": null,
+   "kind": "steady",
+   "fp_seconds": 1,
+   "benign_seconds": 67,
+   "attack_seconds": 0,
+   "anomalous_attack_seconds": 0,
+   "detected": false,
+   "delay_s": null,
+   "predicted": null,
+   "false_alarms": 0
+  },
+  {
+   "name": "synflood-high-2",
+   "family": "synflood",
+   "level": "high",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "synflood",
+   "false_alarms": 0
+  },
+  {
+   "name": "portscan-low-2",
+   "family": "portscan",
+   "level": "low",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "portscan",
+   "false_alarms": 0
+  },
+  {
+   "name": "benign-search-2",
+   "family": "benign",
+   "level": null,
+   "kind": "search",
+   "fp_seconds": 0,
+   "benign_seconds": 67,
+   "attack_seconds": 0,
+   "anomalous_attack_seconds": 0,
+   "detected": false,
+   "delay_s": null,
+   "predicted": null,
+   "false_alarms": 0
+  },
+  {
+   "name": "beacon-high-2",
+   "family": "beacon",
+   "level": "high",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "beacon",
+   "false_alarms": 0
+  },
+  {
+   "name": "slowloris-low-2",
+   "family": "slowloris",
+   "level": "low",
+   "kind": "steady",
+   "fp_seconds": 0,
+   "benign_seconds": 16,
+   "attack_seconds": 40,
+   "anomalous_attack_seconds": 39,
+   "detected": true,
+   "delay_s": 3,
+   "predicted": "slowloris",
+   "false_alarms": 0
+  }
+ ],
+ "detector_train": {
+  "benign": 786,
+  "attack": 888
+ },
+ "superseded_mig": [
+  {
+   "mig": "cold",
+   "dispatch": "std",
+   "rep": 2,
+   "result": "FAILURE"
+  }
+ ],
+ "mig_bench": {
+  "warm|fast": {
+   "trigger_to_start": 0.31,
+   "action": 0.969,
+   "serving": 0.611,
+   "trigger_to_serving": 0.974,
+   "write_gap": 0.476,
+   "failed": 11,
+   "failed_orders": 6,
+   "lost": 0,
+   "ok": 5,
+   "reprotect": 1.78,
+   "n": 5
+  },
+  "warm|std": {
+   "trigger_to_start": 8.563,
+   "action": 1.188,
+   "serving": 0.74,
+   "trigger_to_serving": 9.341,
+   "write_gap": 0.581,
+   "failed": 7,
+   "failed_orders": 5,
+   "lost": 0,
+   "ok": 5,
+   "reprotect": 2.056,
+   "n": 5
+  },
+  "cold|fast": {
+   "trigger_to_start": 0.416,
+   "action": 3.014,
+   "serving": 2.624,
+   "trigger_to_serving": 3.188,
+   "write_gap": 2.475,
+   "failed": 25,
+   "failed_orders": 25,
+   "lost": 0,
+   "ok": 5,
+   "reprotect": null,
+   "n": 5
+  },
+  "cold|std": {
+   "trigger_to_start": 7.07,
+   "action": 2.846,
+   "serving": 2.489,
+   "trigger_to_serving": 9.671,
+   "write_gap": 2.379,
+   "failed": 31,
+   "failed_orders": 24,
+   "lost": 0,
+   "ok": 5,
+   "reprotect": null,
+   "n": 5
+  }
+ },
+ "mig_bench_runs": {
+  "warm|fast": [
+   {
+    "trigger_to_start": -366.0217204093933,
+    "action": 1.1694607734680176,
+    "serving": 0.7630958557128906,
+    "trigger_to_serving": -365.0959463119507,
+    "write_gap": 0.5927228927612305,
+    "failed": 11,
+    "failed_orders": 7,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 0.4048008918762207,
+    "action": 1.0503973960876465,
+    "serving": 0.6511533260345459,
+    "trigger_to_serving": 1.1887848377227783,
+    "write_gap": 0.5286824703216553,
+    "failed": 11,
+    "failed_orders": 6,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 0.3207564353942871,
+    "action": 0.9691464900970459,
+    "serving": 0.611403226852417,
+    "trigger_to_serving": 1.066709280014038,
+    "write_gap": 0.4764266014099121,
+    "failed": 6,
+    "failed_orders": 3,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 0.28733205795288086,
+    "action": 0.9097537994384766,
+    "serving": 0.570274829864502,
+    "trigger_to_serving": 0.973501443862915,
+    "write_gap": 0.4546642303466797,
+    "failed": 11,
+    "failed_orders": 7,
+    "lost": 0,
+    "ok": true,
+    "reprotect": 1.681981086730957
+   },
+   {
+    "trigger_to_start": 0.3097982406616211,
+    "action": 0.8569586277008057,
+    "serving": 0.5406093597412109,
+    "trigger_to_serving": 0.9542372226715088,
+    "write_gap": 0.42447948455810547,
+    "failed": 3,
+    "failed_orders": 3,
+    "lost": 0,
+    "ok": true,
+    "reprotect": 1.8775043487548828
+   }
+  ],
+  "warm|std": [
+   {
+    "trigger_to_start": -356.2510414123535,
+    "action": 1.1880815029144287,
+    "serving": 0.7401766777038574,
+    "trigger_to_serving": -355.36183309555054,
+    "write_gap": 0.5813195705413818,
+    "failed": 7,
+    "failed_orders": 5,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 8.575007438659668,
+    "action": 1.2737541198730469,
+    "serving": 0.8072793483734131,
+    "trigger_to_serving": 9.560559272766113,
+    "write_gap": 0.6442644596099854,
+    "failed": 5,
+    "failed_orders": 5,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 8.537065267562866,
+    "action": 1.033247709274292,
+    "serving": 0.6522567272186279,
+    "trigger_to_serving": 9.323253154754639,
+    "write_gap": 0.5213203430175781,
+    "failed": 8,
+    "failed_orders": 6,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 9.39999771118164,
+    "action": 1.187781810760498,
+    "serving": 0.7902402877807617,
+    "trigger_to_serving": 10.298563480377197,
+    "write_gap": 0.6405062675476074,
+    "failed": 7,
+    "failed_orders": 4,
+    "lost": 0,
+    "ok": true,
+    "reprotect": 2.098284959793091
+   },
+   {
+    "trigger_to_start": 8.56326413154602,
+    "action": 0.9949004650115967,
+    "serving": 0.666719913482666,
+    "trigger_to_serving": 9.340763568878174,
+    "write_gap": 0.5196130275726318,
+    "failed": 5,
+    "failed_orders": 5,
+    "lost": 0,
+    "ok": true,
+    "reprotect": 2.0135836601257324
+   }
+  ],
+  "cold|fast": [
+   {
+    "trigger_to_start": 0.8052010536193848,
+    "action": 3.484632730484009,
+    "serving": 2.992018938064575,
+    "trigger_to_serving": 3.973640203475952,
+    "write_gap": 2.7860329151153564,
+    "failed": 25,
+    "failed_orders": 25,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 0.41612839698791504,
+    "action": 3.0140411853790283,
+    "serving": 2.6242246627807617,
+    "trigger_to_serving": 3.187551259994507,
+    "write_gap": 2.474623680114746,
+    "failed": 21,
+    "failed_orders": 14,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 0.42545509338378906,
+    "action": 4.139480352401733,
+    "serving": 3.803781747817993,
+    "trigger_to_serving": 4.3612565994262695,
+    "write_gap": 3.681034803390503,
+    "failed": 35,
+    "failed_orders": 34,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 0.27341556549072266,
+    "action": 2.6978952884674072,
+    "serving": 2.3202452659606934,
+    "trigger_to_serving": 2.7215359210968018,
+    "write_gap": 2.19455623626709,
+    "failed": 20,
+    "failed_orders": 17,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 0.2853565216064453,
+    "action": 2.678173065185547,
+    "serving": 2.368046522140503,
+    "trigger_to_serving": 2.7663824558258057,
+    "write_gap": 2.2596402168273926,
+    "failed": 43,
+    "failed_orders": 33,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   }
+  ],
+  "cold|std": [
+   {
+    "trigger_to_start": 7.069890022277832,
+    "action": 2.81307315826416,
+    "serving": 2.4889700412750244,
+    "trigger_to_serving": 9.671422243118286,
+    "write_gap": 2.378730058670044,
+    "failed": 31,
+    "failed_orders": 24,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 5.7228686809539795,
+    "action": 3.126455545425415,
+    "serving": 2.7212862968444824,
+    "trigger_to_serving": 8.565870761871338,
+    "write_gap": 2.5504627227783203,
+    "failed": 27,
+    "failed_orders": 24,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 5.879491329193115,
+    "action": 2.8461573123931885,
+    "serving": 2.4557864665985107,
+    "trigger_to_serving": 8.466976642608643,
+    "write_gap": 2.332689046859741,
+    "failed": 199,
+    "failed_orders": 195,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 9.108469009399414,
+    "action": 3.0215792655944824,
+    "serving": 2.659775972366333,
+    "trigger_to_serving": 11.873293399810791,
+    "write_gap": 2.5334396362304688,
+    "failed": 37,
+    "failed_orders": 34,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   },
+   {
+    "trigger_to_start": 8.863343954086304,
+    "action": 2.6033451557159424,
+    "serving": 2.286510705947876,
+    "trigger_to_serving": 11.260033130645752,
+    "write_gap": 2.1585001945495605,
+    "failed": 20,
+    "failed_orders": 16,
+    "lost": 0,
+    "ok": true,
+    "reprotect": null
+   }
+  ]
+ },
+ "superseded_resp": [
+  {
+   "family": "beacon",
+   "rep": 0,
+   "detected": true,
+   "ok": null
+  }
+ ],
+ "response_runs": [
+  {
+   "family": "httpflood",
+   "level": "high",
+   "rep": 0,
+   "detected": true,
+   "predicted": "httpflood",
+   "action": "isolate",
+   "scope": "attacker",
+   "mode": null,
+   "ok": true,
+   "t_detect": 1.4271962642669678,
+   "t_dispatch": 0.5867767333984375,
+   "t_action": 0.5083889961242676,
+   "t_total": 2.522361993789673,
+   "residual": {
+    "cpu": 0.04997831331962545,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 189.91759061457668,
+    "passive": 26.388549432762236,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797745712.7952259,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.9531,
+   "client_after": 0.0322
+  },
+  {
+   "family": "beacon",
+   "level": "high",
+   "rep": 0,
+   "detected": true,
+   "predicted": "beacon",
+   "action": "migrate",
+   "scope": null,
+   "mode": "warm",
+   "ok": true,
+   "t_detect": 2.1467106342315674,
+   "t_dispatch": 0.29676008224487305,
+   "t_action": 0.9474356174468994,
+   "t_total": 3.39090633392334,
+   "residual": {
+    "cpu": 0.035984716612297726,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 164.33020586282635,
+    "passive": 23.190150705702987,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797748221.7580936,
+    "node": "node-b"
+   },
+   "lost": 0,
+   "client_before": 0.0468,
+   "client_during": 0.0615,
+   "client_after": 0.0042
+  },
+  {
+   "family": "portscan",
+   "level": "high",
+   "rep": 0,
+   "detected": true,
+   "predicted": "portscan",
+   "action": "isolate",
+   "scope": "lockdown",
+   "mode": null,
+   "ok": true,
+   "t_detect": 2.0871500968933105,
+   "t_dispatch": 0.7772164344787598,
+   "t_action": 0.40364694595336914,
+   "t_total": 3.2680134773254395,
+   "residual": {
+    "cpu": 0.03798474743089124,
+    "ck": 0.0,
+    "rst": 53785.40276352541,
+    "inseg": 53969.128989256926,
+    "passive": 24.790045691739554,
+    "active": 0.0,
+    "afail": 1.5993577865638422,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797745929.1712115,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0,
+   "client_after": 0.0
+  },
+  {
+   "family": "miner",
+   "level": "high",
+   "rep": 0,
+   "detected": true,
+   "predicted": "miner",
+   "action": "migrate",
+   "scope": null,
+   "mode": "warm",
+   "ok": true,
+   "t_detect": 2.447866678237915,
+   "t_dispatch": 0.5541872978210449,
+   "t_action": 1.222691297531128,
+   "t_total": 4.224745273590088,
+   "residual": {
+    "cpu": 0.047980685570355175,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 188.5241103868539,
+    "passive": 26.38937706369535,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797746041.4824996,
+    "node": "node-b"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.042,
+   "client_after": 0.0052
+  },
+  {
+   "family": "synflood",
+   "level": "high",
+   "rep": 0,
+   "detected": true,
+   "predicted": "synflood",
+   "action": "isolate",
+   "scope": "lockdown",
+   "mode": null,
+   "ok": true,
+   "t_detect": 1.6772572994232178,
+   "t_dispatch": 0.3943150043487549,
+   "t_action": 0.27410149574279785,
+   "t_total": 2.3456737995147705,
+   "residual": {
+    "cpu": 0.041962236724200484,
+    "ck": 5.3951447216829145,
+    "rst": 0.0,
+    "inseg": 172.24499074409897,
+    "passive": 23.978420985257397,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 12.588671017260134,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 63,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797746137.4067967,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0,
+   "client_after": 0.0
+  },
+  {
+   "family": "slowloris",
+   "level": "high",
+   "rep": 0,
+   "detected": true,
+   "predicted": "slowloris",
+   "action": "isolate",
+   "scope": "attacker",
+   "mode": null,
+   "ok": true,
+   "t_detect": 1.2208728790283203,
+   "t_dispatch": 0.5049927234649658,
+   "t_action": 0.4556548595428467,
+   "t_total": 2.181520462036133,
+   "residual": {
+    "cpu": 0.03998679215863785,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 164.5456497327948,
+    "passive": 22.792471530423583,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797746252.6270583,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.9216,
+   "client_after": 0.0152
+  },
+  {
+   "family": "miner",
+   "level": "low",
+   "rep": 1,
+   "detected": true,
+   "predicted": "miner",
+   "action": "migrate",
+   "scope": null,
+   "mode": "warm",
+   "ok": true,
+   "t_detect": 4.0066492557525635,
+   "t_dispatch": 0.45664334297180176,
+   "t_action": 1.2547869682312012,
+   "t_total": 5.718079566955566,
+   "residual": {
+    "cpu": 0.04797981653492588,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 195.91758418428068,
+    "passive": 27.188562703124667,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797746368.3206756,
+    "node": "node-b"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0583,
+   "client_after": 0.0
+  },
+  {
+   "family": "httpflood",
+   "level": "low",
+   "rep": 1,
+   "detected": true,
+   "predicted": "httpflood",
+   "action": "isolate",
+   "scope": "attacker",
+   "mode": null,
+   "ok": true,
+   "t_detect": 2.042410135269165,
+   "t_dispatch": 0.48281145095825195,
+   "t_action": 0.26715779304504395,
+   "t_total": 2.792379379272461,
+   "residual": {
+    "cpu": 0.03998174928255639,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 180.9174155035679,
+    "passive": 25.18850204801056,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797746468.8912268,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0,
+   "client_after": 0.0
+  },
+  {
+   "family": "portscan",
+   "level": "low",
+   "rep": 1,
+   "detected": true,
+   "predicted": "portscan",
+   "action": "isolate",
+   "scope": "lockdown",
+   "mode": null,
+   "ok": true,
+   "t_detect": 1.2616493701934814,
+   "t_dispatch": 0.5636184215545654,
+   "t_action": 0.3292391300201416,
+   "t_total": 2.1545069217681885,
+   "residual": {
+    "cpu": 0.035988217587377774,
+    "ck": 0.0,
+    "rst": 59577.49454319317,
+    "inseg": 59765.832881900445,
+    "passive": 25.59162139546865,
+    "active": 0.0,
+    "afail": 1.7994108793688894,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797746577.4502795,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0,
+   "client_after": 0.0
+  },
+  {
+   "family": "beacon",
+   "level": "low",
+   "rep": 1,
+   "detected": true,
+   "predicted": "beacon",
+   "action": "migrate",
+   "scope": null,
+   "mode": "warm",
+   "ok": true,
+   "t_detect": 1.6222827434539795,
+   "t_dispatch": 0.33884286880493164,
+   "t_action": 0.9494876861572266,
+   "t_total": 2.9106132984161377,
+   "residual": {
+    "cpu": 0.04996842472246065,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 215.66372110214016,
+    "passive": 29.781181134586546,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797746689.821223,
+    "node": "node-b"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0781,
+   "client_after": 0.0052
+  },
+  {
+   "family": "slowloris",
+   "level": "low",
+   "rep": 1,
+   "detected": true,
+   "predicted": "slowloris",
+   "action": "isolate",
+   "scope": "attacker",
+   "mode": null,
+   "ok": true,
+   "t_detect": 1.347567081451416,
+   "t_dispatch": 0.3245072364807129,
+   "t_action": 0.21857380867004395,
+   "t_total": 1.8906481266021729,
+   "residual": {
+    "cpu": 0.04997955919841553,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 184.1246960869628,
+    "passive": 25.78945254638241,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797748322.7520814,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.5682,
+   "client_after": 0.0192
+  },
+  {
+   "family": "synflood",
+   "level": "low",
+   "rep": 1,
+   "detected": true,
+   "predicted": "synflood",
+   "action": "isolate",
+   "scope": "lockdown",
+   "mode": null,
+   "ok": true,
+   "t_detect": 2.5236387252807617,
+   "t_dispatch": 0.27843213081359863,
+   "t_action": 0.18822455406188965,
+   "t_total": 2.99029541015625,
+   "residual": {
+    "cpu": 0.04397277114838919,
+    "ck": 1.199257394956069,
+    "rst": 0.0,
+    "inseg": 196.67821277279532,
+    "passive": 26.783415154018876,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 12.792078879531402,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 64,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797748433.5551713,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0,
+   "client_after": 0.0
+  },
+  {
+   "family": "httpflood",
+   "level": "high",
+   "rep": 2,
+   "detected": true,
+   "predicted": "httpflood",
+   "action": "isolate",
+   "scope": "attacker",
+   "mode": null,
+   "ok": true,
+   "t_detect": 2.015702486038208,
+   "t_dispatch": 0.3856368064880371,
+   "t_action": 0.2666313648223877,
+   "t_total": 2.667970657348633,
+   "residual": {
+    "cpu": 0.04797880574910828,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 187.31725411214376,
+    "passive": 25.788608090145726,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797748543.4672887,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.625,
+   "client_after": 0.0
+  },
+  {
+   "family": "slowloris",
+   "level": "high",
+   "rep": 2,
+   "detected": true,
+   "predicted": "slowloris",
+   "action": "isolate",
+   "scope": "attacker",
+   "mode": null,
+   "ok": true,
+   "t_detect": 2.1300525665283203,
+   "t_dispatch": 0.4110562801361084,
+   "t_action": 0.2149500846862793,
+   "t_total": 2.756058931350708,
+   "residual": {
+    "cpu": 0.03998467460563277,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 179.9310357253475,
+    "passive": 24.990421628520487,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797748658.754357,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.9667,
+   "client_after": 0.0197
+  },
+  {
+   "family": "portscan",
+   "level": "high",
+   "rep": 2,
+   "detected": true,
+   "predicted": "portscan",
+   "action": "isolate",
+   "scope": "lockdown",
+   "mode": null,
+   "ok": true,
+   "t_detect": 2.2215402126312256,
+   "t_dispatch": 0.47887253761291504,
+   "t_action": 0.3494870662689209,
+   "t_total": 3.0498998165130615,
+   "residual": {
+    "cpu": 0.039949184206109885,
+    "ck": 0.0,
+    "rst": 57920.32472122843,
+    "inseg": 58118.47267489074,
+    "passive": 26.96569933912418,
+    "active": 0.0,
+    "afail": 1.997459210305495,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797748769.0523098,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0,
+   "client_after": 0.0
+  },
+  {
+   "family": "synflood",
+   "level": "high",
+   "rep": 2,
+   "detected": true,
+   "predicted": "synflood",
+   "action": "isolate",
+   "scope": "lockdown",
+   "mode": null,
+   "ok": true,
+   "t_detect": 2.206702709197998,
+   "t_dispatch": 0.33916592597961426,
+   "t_action": 0.22411060333251953,
+   "t_total": 2.769979238510132,
+   "residual": {
+    "cpu": 0.04996361759165563,
+    "ck": 4.79650728879894,
+    "rst": 0.0,
+    "inseg": 198.65534354442278,
+    "passive": 27.77977138096053,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 12.790686103463841,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 64,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797748878.4199243,
+    "node": "node-a"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0,
+   "client_after": 0.0
+  },
+  {
+   "family": "miner",
+   "level": "high",
+   "rep": 2,
+   "detected": true,
+   "predicted": "miner",
+   "action": "migrate",
+   "scope": null,
+   "mode": "warm",
+   "ok": true,
+   "t_detect": 1.5204341411590576,
+   "t_dispatch": 0.30921244621276855,
+   "t_action": 0.9554224014282227,
+   "t_total": 2.785068988800049,
+   "residual": {
+    "cpu": 0.041980732700717706,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 209.10403049976537,
+    "passive": 29.1866046395466,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797748990.8775923,
+    "node": "node-b"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.0877,
+   "client_after": 0.0066
+  },
+  {
+   "family": "beacon",
+   "level": "high",
+   "rep": 2,
+   "detected": true,
+   "predicted": "beacon",
+   "action": "migrate",
+   "scope": null,
+   "mode": "warm",
+   "ok": true,
+   "t_detect": 1.4252572059631348,
+   "t_dispatch": 0.3410005569458008,
+   "t_action": 0.9398117065429688,
+   "t_total": 2.7060694694519043,
+   "residual": {
+    "cpu": 0.04797908016638558,
+    "ck": 0.0,
+    "rst": 0.0,
+    "inseg": 198.11361852036714,
+    "passive": 27.787883929698317,
+    "active": 0.0,
+    "afail": 0.0,
+    "retrans": 0.0,
+    "nproc": 3,
+    "est": 0,
+    "synrecv": 0,
+    "synsent": 0,
+    "srcs": 0,
+    "t": 1797749095.7204764,
+    "node": "node-b"
+   },
+   "lost": 0,
+   "client_before": 0.0,
+   "client_during": 0.1228,
+   "client_after": 0.0141
+  }
+ ],
+ "e2e": [
+  {
+   "config": "baseline",
+   "rep": 0,
+   "ci_result": "SUCCESS",
+   "ci": 70.31299996376038,
+   "predeploy": 46.94500017166138,
+   "deploy": 22.094,
+   "detect": 1.7460401058197021,
+   "dispatch": 5.725836753845215,
+   "action": 3.0568058490753174,
+   "serving": 2.6917269229888916,
+   "attack_to_serving": 10.271234512329102,
+   "mode": "cold",
+   "predicted": "miner",
+   "lost": 0
+  },
+  {
+   "config": "optimized",
+   "rep": 0,
+   "ci_result": "SUCCESS",
+   "ci": 35.56700015068054,
+   "predeploy": 23.992000102996826,
+   "deploy": 10.169,
+   "detect": 2.2246901988983154,
+   "dispatch": 0.9823942184448242,
+   "action": 1.1335172653198242,
+   "serving": 0.7012295722961426,
+   "attack_to_serving": 4.038290500640869,
+   "mode": "warm",
+   "predicted": "miner",
+   "lost": 0
+  },
+  {
+   "config": "baseline",
+   "rep": 1,
+   "ci_result": "SUCCESS",
+   "ci": 66.0789999961853,
+   "predeploy": 46.46900010108948,
+   "deploy": 18.248,
+   "detect": 2.3159682750701904,
+   "dispatch": 10.040303707122803,
+   "action": 3.7449827194213867,
+   "serving": 3.300286293029785,
+   "attack_to_serving": 15.793395280838013,
+   "mode": "cold",
+   "predicted": "miner",
+   "lost": 0
+  },
+  {
+   "config": "optimized",
+   "rep": 1,
+   "ci_result": "SUCCESS",
+   "ci": 32.587000131607056,
+   "predeploy": 23.111000061035156,
+   "deploy": 8.308,
+   "detect": 2.590989828109741,
+   "dispatch": 0.7099835872650146,
+   "action": 1.9236793518066406,
+   "serving": 1.022308588027954,
+   "attack_to_serving": 4.584456443786621,
+   "mode": "warm",
+   "predicted": "miner",
+   "lost": 0
+  },
+  {
+   "config": "baseline",
+   "rep": 2,
+   "ci_result": "SUCCESS",
+   "ci": 64.59100008010864,
+   "predeploy": 44.96000003814697,
+   "deploy": 18.5,
+   "detect": 2.2065212726593018,
+   "dispatch": 10.039490222930908,
+   "action": 2.973240375518799,
+   "serving": 2.6495723724365234,
+   "attack_to_serving": 14.996502876281738,
+   "mode": "cold",
+   "predicted": "miner",
+   "lost": 0
+  },
+  {
+   "config": "optimized",
+   "rep": 2,
+   "ci_result": "SUCCESS",
+   "ci": 34.49499988555908,
+   "predeploy": 23.082000017166138,
+   "deploy": 10.159,
+   "detect": 1.467292070388794,
+   "dispatch": 0.3408033847808838,
+   "action": 1.056420087814331,
+   "serving": 0.6698360443115234,
+   "attack_to_serving": 2.5983800888061523,
+   "mode": "warm",
+   "predicted": "beacon",
+   "lost": 0
+  }
+ ]
+}

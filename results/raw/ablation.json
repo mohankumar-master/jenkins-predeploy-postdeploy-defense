@@ -1,0 +1,55 @@
+{
+ "k_sweep": {
+  "1": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9521,
+   "fpr_s": 0.0204,
+   "false_alarms": 9,
+   "false_alarm_sessions": 5,
+   "median_delay": 2.0
+  },
+  "2": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9521,
+   "fpr_s": 0.0204,
+   "false_alarms": 2,
+   "false_alarm_sessions": 2,
+   "median_delay": 3.0
+  },
+  "3": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9521,
+   "fpr_s": 0.0204,
+   "false_alarms": 1,
+   "false_alarm_sessions": 1,
+   "median_delay": 4.0
+  },
+  "4": {
+   "sessions": 12,
+   "detected": 12,
+   "correct": 12,
+   "recall_s": 0.9521,
+   "fpr_s": 0.0204,
+   "false_alarms": 0,
+   "false_alarm_sessions": 0,
+   "median_delay": 5.0
+  }
+ },
+ "entropy_all_files_c2": {
+  "block": true,
+  "r2_files": 7
+ },
+ "no_manifest": {
+  "c1": false,
+  "c2": false,
+  "c3": true,
+  "c3_violation": "process python3 /srv/metrics_agent.py"
+ },
+ "full_scan_without_ownership_filter_raw_findings_c1": 27
+}

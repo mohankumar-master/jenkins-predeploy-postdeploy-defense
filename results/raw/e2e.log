@@ -1,0 +1,8 @@
+baseline 0 SUCCESS miner cold 0
+optimized 0 SUCCESS miner warm 0
+baseline 1 SUCCESS miner cold 0
+optimized 1 SUCCESS miner warm 0
+baseline 2 SUCCESS miner cold 0
+optimized 2 SUCCESS beacon warm 0
+E2E DONE
+PHASED DONE

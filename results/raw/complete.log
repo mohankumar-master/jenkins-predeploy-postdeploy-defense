@@ -1,0 +1,37 @@
+mig cold std 2
+cold std 2 SUCCESS 2.46 0
+mig warm fast 3
+warm fast 3 SUCCESS 0.57 0
+mig warm std 3
+warm std 3 SUCCESS 0.79 0
+mig cold fast 3
+cold fast 3 SUCCESS 2.32 0
+mig cold std 3
+cold std 3 SUCCESS 2.66 0
+mig warm fast 4
+warm fast 4 SUCCESS 0.54 0
+mig warm std 4
+warm std 4 SUCCESS 0.67 0
+mig cold fast 4
+cold fast 4 SUCCESS 2.37 0
+mig cold std 4
+cold std 4 SUCCESS 2.29 0
+resp beacon 0
+beacon high 0 beacon migrate 2.15 0
+resp slowloris 1
+slowloris low 1 slowloris isolate 1.35 0
+resp synflood 1
+synflood low 1 synflood isolate 2.52 0
+resp httpflood 2
+httpflood high 2 httpflood isolate 2.02 0
+resp slowloris 2
+slowloris high 2 slowloris isolate 2.13 0
+resp portscan 2
+portscan high 2 portscan isolate 2.22 0
+resp synflood 2
+synflood high 2 synflood isolate 2.21 0
+resp miner 2
+miner high 2 miner migrate 1.52 0
+resp beacon 2
+beacon high 2 beacon migrate 1.43 0
+COMPLETE DONE

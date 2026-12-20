@@ -1,0 +1,14 @@
+warm fast 0 SUCCESS 0.76 0
+warm std 0 SUCCESS 0.74 0
+cold fast 0 SUCCESS 2.99 0
+cold std 0 SUCCESS 2.49 0
+warm std 1 SUCCESS 0.81 0
+cold std 1 SUCCESS 2.72 0
+warm fast 1 SUCCESS 0.65 0
+cold fast 1 SUCCESS 2.62 0
+cold std 2 FAILURE None 0
+cold fast 2 SUCCESS 3.8 0
+warm std 2 SUCCESS 0.65 0
+warm fast 2 SUCCESS 0.61 0
+rollout failed: error: timed out waiting for the condition
+

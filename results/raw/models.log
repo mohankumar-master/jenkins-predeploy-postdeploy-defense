@@ -1,0 +1,24 @@
+iforest rf {'sessions': 12, 'detected': 10, 'correct': 10, 'recall_s': 0.3417, 'fpr_s': 0.0153, 'false_alarms': 0, 'false_alarm_sessions': 0, 'median_delay': 3.0}
+iforest knn {'sessions': 12, 'detected': 10, 'correct': 10, 'recall_s': 0.3417, 'fpr_s': 0.0153, 'false_alarms': 0, 'false_alarm_sessions': 0, 'median_delay': 3.0}
+iforest dt {'sessions': 12, 'detected': 10, 'correct': 10, 'recall_s': 0.3417, 'fpr_s': 0.0153, 'false_alarms': 0, 'false_alarm_sessions': 0, 'median_delay': 3.0}
+iforest gnb {'sessions': 12, 'detected': 10, 'correct': 8, 'recall_s': 0.3417, 'fpr_s': 0.0153, 'false_alarms': 0, 'false_alarm_sessions': 0, 'median_delay': 3.0}
+ocsvm rf {'sessions': 12, 'detected': 12, 'correct': 12, 'recall_s': 0.9229, 'fpr_s': 0.056, 'false_alarms': 6, 'false_alarm_sessions': 5, 'median_delay': 3.0}
+ocsvm knn {'sessions': 12, 'detected': 12, 'correct': 12, 'recall_s': 0.9229, 'fpr_s': 0.056, 'false_alarms': 6, 'false_alarm_sessions': 5, 'median_delay': 3.0}
+ocsvm dt {'sessions': 12, 'detected': 12, 'correct': 12, 'recall_s': 0.9229, 'fpr_s': 0.056, 'false_alarms': 6, 'false_alarm_sessions': 5, 'median_delay': 3.0}
+ocsvm gnb {'sessions': 12, 'detected': 12, 'correct': 10, 'recall_s': 0.9229, 'fpr_s': 0.056, 'false_alarms': 6, 'false_alarm_sessions': 5, 'median_delay': 3.0}
+lof rf {'sessions': 12, 'detected': 12, 'correct': 10, 'recall_s': 0.9042, 'fpr_s': 0.0305, 'false_alarms': 0, 'false_alarm_sessions': 0, 'median_delay': 3.0}
+lof knn {'sessions': 12, 'detected': 12, 'correct': 10, 'recall_s': 0.9042, 'fpr_s': 0.0305, 'false_alarms': 0, 'false_alarm_sessions': 0, 'median_delay': 3.0}
+lof dt {'sessions': 12, 'detected': 12, 'correct': 10, 'recall_s': 0.9042, 'fpr_s': 0.0305, 'false_alarms': 0, 'false_alarm_sessions': 0, 'median_delay': 3.0}
+lof gnb {'sessions': 12, 'detected': 12, 'correct': 11, 'recall_s': 0.9042, 'fpr_s': 0.0305, 'false_alarms': 0, 'false_alarm_sessions': 0, 'median_delay': 3.0}
+/usr/local/lib/python3.13/site-packages/sklearn/covariance/_robust_covariance.py:793: UserWarning: The covariance matrix associated to your dataset is not full rank
+  warnings.warn(
+robustcov rf {'sessions': 12, 'detected': 10, 'correct': 10, 'recall_s': 0.8146, 'fpr_s': 0.0305, 'false_alarms': 1, 'false_alarm_sessions': 1, 'median_delay': 3.0}
+/usr/local/lib/python3.13/site-packages/sklearn/covariance/_robust_covariance.py:793: UserWarning: The covariance matrix associated to your dataset is not full rank
+  warnings.warn(
+robustcov knn {'sessions': 12, 'detected': 10, 'correct': 10, 'recall_s': 0.8146, 'fpr_s': 0.0305, 'false_alarms': 1, 'false_alarm_sessions': 1, 'median_delay': 3.0}
+/usr/local/lib/python3.13/site-packages/sklearn/covariance/_robust_covariance.py:793: UserWarning: The covariance matrix associated to your dataset is not full rank
+  warnings.warn(
+robustcov dt {'sessions': 12, 'detected': 10, 'correct': 10, 'recall_s': 0.8146, 'fpr_s': 0.0305, 'false_alarms': 1, 'false_alarm_sessions': 1, 'median_delay': 3.0}
+/usr/local/lib/python3.13/site-packages/sklearn/covariance/_robust_covariance.py:793: UserWarning: The covariance matrix associated to your dataset is not full rank
+  warnings.warn(
+robustcov gnb {'sessions': 12, 'detected': 10, 'correct': 9, 'recall_s': 0.8146, 'fpr_s': 0.0305, 'false_alarms': 1, 'false_alarm_sessions': 1, 'median_delay': 3.0}

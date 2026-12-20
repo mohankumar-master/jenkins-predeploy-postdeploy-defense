@@ -1,0 +1,12 @@
+httpflood high 0 httpflood isolate 1.43 0
+beacon high 0 beacon None 2.09 0
+portscan high 0 portscan isolate 2.09 0
+miner high 0 miner migrate 2.45 0
+synflood high 0 synflood isolate 1.68 0
+slowloris high 0 slowloris isolate 1.22 0
+miner low 1 miner migrate 4.01 0
+httpflood low 1 httpflood isolate 2.04 0
+portscan low 1 portscan isolate 1.26 0
+beacon low 1 beacon migrate 1.62 0
+rollout failed: error: timed out waiting for the condition
+

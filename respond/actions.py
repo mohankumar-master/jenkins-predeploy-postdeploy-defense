@@ -59,7 +59,11 @@ def migrate(node, podip, mode='warm', **_):
         stb = [s for s, x in P.items() if x['active'] == 'false' and x['ready'] and not x['deleting']]
         if not stb: mode = 'cold'
     if mode == 'warm':
-        B = P[stb[0]]; pr = post(f'http://{B["ip"]}:8080/promote?src=http://{A["ip"]}:9090'); T['t_promote'] = time.time()
+        B = P[stb[0]]
+        for i in range(5):                                           # the final pull can time out under load; promotion is retried
+            try: pr = post(f'http://{B["ip"]}:8080/promote?src=http://{A["ip"]}:9090'); break
+            except urllib.error.HTTPError: T['promote_retries'] = i + 1; time.sleep(0.1)
+        T['t_promote'] = time.time()
         if not pr.get('ok') or pr['head'] != fence['head']: return dict(action='migrate', mode=mode, ok=False, err='promotion mismatch', **T)
         C.kc('label', 'pod', B['name'], 'active=true', '--overwrite'); C.kc('label', 'pod', A['name'], 'active=false', '--overwrite'); T['t_switch'] = time.time()
         target = B['node']; T['delta'] = pr['delta']; T['n'] = pr['n']

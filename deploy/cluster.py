@@ -61,6 +61,8 @@ def deploy(tag, primary='node-a', standby='node-b', check=False):
     if r.returncode: sys.exit('apply failed: ' + r.stderr[-300:])
     for d in [primary] + ([standby] if standby else []):
         r = kc('rollout', 'status', f'deployment/shop-{d[-1]}', '--timeout=120s')
+        if r.returncode and ensure(tag):                              # the image was garbage-collected meanwhile: re-import and wait again
+            r = kc('rollout', 'status', f'deployment/shop-{d[-1]}', '--timeout=120s')
         if r.returncode: sys.exit('rollout failed: ' + r.stderr[-300:])
     return time.time() - t0
 def pods():
